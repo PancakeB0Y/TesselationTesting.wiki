@@ -38,7 +38,7 @@ The model has a wavy texture  which starts to smooth as the mesh gains more tria
 
 ![The image shows the same wall with tessellation factor 20 and amplitude of 20.](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/Amplitude20.jpg?raw=true)
 
-If we lower the value to 20, then the mesh is a lot less "wavy" while still having a 3D look. Amplitude has no impact on FPS.
+If we lower the amplitude to 20, then the mesh is a lot less "wavy" while still having a 3D look. Amplitude has no impact on FPS.
 
 ## Comparing City Sizes
 
