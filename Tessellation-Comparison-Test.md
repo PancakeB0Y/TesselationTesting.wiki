@@ -43,6 +43,7 @@ If we lower the amplitude to 20, then the mesh is a lot less "wavy" while still 
 ## Comparing City Sizes
 
 For this test, there were tested 6 different city sizes using tessellation factor 20. 
+
 The city generation process starts with a grid of random points. For the test I changed the city size by changing the size of the grid. I tested 3x3, 6x6, 9x9, 12x12, 15x15 and 18x18 with the corresponding triangles counts in the scene: 0.4 million, 2.5 million, 6.5 million, 12.5 million, 20 million and 29 million. There were multiple attempts to test a 21x21 city with 40 million triangles but Unity couldn't handle it and always crashed.
 
 ![The chart shows the results for the average FPS across 6 different scenes and the corresponding triangles in the scenes.](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/chart2.png?raw=true)
