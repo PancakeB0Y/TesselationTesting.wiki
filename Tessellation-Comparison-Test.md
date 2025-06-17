@@ -1,6 +1,5 @@
 # Tessellation Comparison Test
-
-//header image
+![](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/Cover.jpg?raw=true)
 
 ## Brief Description:
 
