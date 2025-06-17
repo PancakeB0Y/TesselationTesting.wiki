@@ -9,7 +9,7 @@ Tessellation in 3D rendering is the process of dividing object into suitable str
 
 For the purposes of this test I will be comparing different tessellation factors for wall textures (substances) that are placed on a flat plat mesh. Increasing the tessellation factor allows the mesh to warp according to its height map, turning the flat plane into an actual 3D wall with cracks and crevices.
 
-For the testing I have Unity scene with a procedurally generated city. All the buildings in the city use these wall textures. The camera follows pre-determined points across the city and records the frame rate. The tessellation factor of the textures and the amount of vertices in the scene are a significant cost of the total rendering time.
+**Testing environment:** For the testing I have a Unity scene with a procedurally generated city. All the buildings in the city use these wall textures. The camera follows pre-determined points across the city and records the frame rate. The tessellation factor of the textures and the amount of vertices in the scene are a significant cost of the total rendering time.
 
 **Evaluation Proposal:** Implement tessellation for textures in Unity and compare the FPS using different tessellation factor values and across different triangle counts in the scene.
 
