@@ -13,11 +13,15 @@ For the purposes of this test I will be comparing different tessellation factors
 
 **Evaluation Proposal:** Implement tessellation for textures in Unity and compare the FPS using different tessellation factor values and across different triangle counts in the scene.
 
-**Relevance:** Tessallation is widely used in modern games to improve their level of realism (Tatarchuk, Barczak, & Bilodeau, 2010). I has been used for mesh refinement since the early 2000s (Boubekeur & Schlick, 2005) and up to the high definition render pipeline in Unity 3D (Unity 3D HDRP Manual - Tessellation).
+**Relevance:** Tessellation is widely used in modern games to improve their level of realism (Tatarchuk, Barczak, & Bilodeau, 2010). I has been used for mesh refinement since the early 2000s (Boubekeur & Schlick, 2005) and up to the high definition render pipeline in Unity 3D (Unity 3D HDRP Manual - Tessellation).
 
 * Tatarchuk, N., Barczak, J., & Bilodeau, B. (2010). Programming for real-time tessellation on gpu. AMD whitepaper, 5(3).
 * Boubekeur, T., & Schlick, C. (2005). Generic mesh refinement on GPU. Generic Mesh Refinement on GPU, 99–104. https://doi.org/10.1145/1071866.1071882
 * Unity 3D HDRP Manual - Tessellation. (2025, June 17). Retrieved from https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@12.0/manual/Tessellation.html
+
+## How triangle count scales with tessellation factor
+
+At tessellation factor n, each edge of the triangle is subdivided into n segments. At tessellation factor 2, triangle consists of 4 smaller triangles. At tessellation factor 3, triangles now consists of 9 smaller triangles. The triangle count increases quadratically (O(n2)) with tessellation factor.
 
 ## Comparing Tessellation Factors
 
