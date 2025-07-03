@@ -33,7 +33,9 @@ For this test, there were tested 17 different tessellation factor values from 1 
 
 ## Analysis
 
-The chart shows that there are downward slopes up until tessellation factor 20 where the FPS starts to fall more gradually. Even at tessellation factor 64 the average FPS is above 60 and doesn't detract too much from the experience of the application. However my scenario doesn't fully represent a full video game but only an environment. I believe that tessellation factor 20 is optimal as the FPS is 90 and there is only 1 FPS difference between tessellation factor 12 and tessellation factor 20. 
+The chart show that FPS drops relatively linearly as tessellation factor increases, even though triangle count scales quadratically. This is likely because the tessellation triangles are only rendered up to a certain distance.
+
+There are downward slopes up until tessellation factor 20 where the FPS starts to fall more gradually. Even at tessellation factor 64 the average FPS is above 60 and doesn't detract too much from the experience of the application. However my scenario doesn't fully represent a full video game but only an environment. I believe that tessellation factor 20 is optimal as the FPS is 90 and there is only 1 FPS difference between tessellation factor 12 and tessellation factor 20. 
 
 ![](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/TF%201-32.png?raw=true)
 ![](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/TF%2036-64.png?raw=true)
@@ -56,7 +58,7 @@ The city generation process starts with a grid of random points. For the test I 
 
 ## Analysis
 
-The chart shows that between 0.4 million and 6.5 million the FPS falls by 20 and between 6.5 and 12.5 the FPS only falls by 15. While both have a difference of 6 million triangles, the FPS drop is not equal. This is most likely because tessellation stops tessellating triangle after a certain distance. The scene is still technically playable at 20 million triangles as the FPS is still above 60. The reason why the FPS is relatively high even at 29 million triangles is because the camera is not constantly rendering all the triangles in the scene.
+The chart shows that between 0.4 million and 6.5 million the FPS falls by 20 and between 6.5 and 12.5 the FPS only falls by 15. While both have a difference of 6 million triangles, the FPS drop is not equal. This is most likely because tessellation stops tessellating triangles after a certain distance. The scene is still technically playable at 20 million triangles as the FPS is still above 60. The reason why the FPS is relatively high even at 29 million triangles is because the camera is not constantly rendering all the triangles in the scene.
 
 ![](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/Cities.png?raw=true)
 
