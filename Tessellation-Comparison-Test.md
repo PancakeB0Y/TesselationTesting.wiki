@@ -21,7 +21,7 @@ For the purposes of this test I will be comparing different tessellation factors
 
 ## How triangle count scales with tessellation factor
 
-At tessellation factor n, each edge of the triangle is subdivided into n segments. At tessellation factor 2, triangle consists of 4 smaller triangles. At tessellation factor 3, triangles now consists of 9 smaller triangles. The triangle count increases quadratically (O(n2)) with tessellation factor.
+At tessellation factor n, each edge of the triangle is subdivided into n segments. At tessellation factor 2, triangle consists of 4 smaller triangles. At tessellation factor 3, triangles now consists of 9 smaller triangles. The triangle count increases approximately quadratically (O(n2)) with tessellation factor.
 
 ## Comparing Tessellation Factors
 
