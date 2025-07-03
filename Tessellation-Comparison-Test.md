@@ -23,6 +23,8 @@ For the purposes of this test I will be comparing different tessellation factors
 
 At tessellation factor n, each edge of the triangle is subdivided into n segments. At tessellation factor 2, triangle consists of 4 smaller triangles. At tessellation factor 3, triangles now consists of 9 smaller triangles. The triangle count increases approximately quadratically (O(n2)) with tessellation factor.
 
+![](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/TF_diagram.png?raw=true)
+
 ## Comparing Tessellation Factors
 
 For this test, there were tested 17 different tessellation factor values from 1 to 64. Where 1 means no tessellation. The test was done in scene with 5.1 million vertices and 8.3 million triangles.
