@@ -50,15 +50,15 @@ If we lower the amplitude to 20, then the mesh is a lot less "wavy" while still 
 
 ## Comparing City Sizes
 
-For this test, there were tested 6 different city sizes using tessellation factor 20. 
+For this test, there were tested 6 different city sizes using tessellation factor 1 and tessellation factor 20. 
 
-The city generation process starts with a grid of random points. For the test I changed the city size by changing the size of the grid. I tested 3x3, 6x6, 9x9, 12x12, 15x15 and 18x18 with the corresponding triangles counts in the scene: 0.4 million, 2.5 million, 6.5 million, 12.5 million, 20 million and 29 million. There were multiple attempts to test a 21x21 city with 40 million triangles but Unity couldn't handle it and always crashed.
+The city generation process starts with a grid of random points. For the test I changed the city size by changing the size of the grid. I tested 3x3, 6x6, 9x9, 12x12, 15x15 and 18x18 with the corresponding triangles counts in the scene: 0.4 million, 2.5 million, 6.5 million, 12.5 million, 20 million and 29 million. 
 
 ![The chart shows the results for the average FPS across 6 different scenes and the corresponding triangles in the scenes.](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/chart2.png?raw=true)
 
 ## Analysis
 
-The chart shows that between 0.4 million and 6.5 million the FPS falls by 20 and between 6.5 and 12.5 the FPS only falls by 15. While both have a difference of 6 million triangles, the FPS drop is not equal. This is most likely because tessellation stops tessellating triangles after a certain distance. The scene is still technically playable at 20 million triangles as the FPS is still above 60. The reason why the FPS is relatively high even at 29 million triangles is because the camera is not constantly rendering all the triangles in the scene.
+The chart shows that as the city size increases the difference in FPS between tessellation factor 1 and 20 decreases. This is most likely because tessellation only tessellates triangles up to a certain distance. From this we can conclude that, if at the proper tessellation factor, tessellation can still be used even for larger scale games without severely affecting performance.
 
 ![](https://github.com/PancakeB0Y/TesselationTesting/blob/main/wiki/images/Cities.png?raw=true)
 
