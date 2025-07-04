@@ -33,7 +33,7 @@ For this test, there were tested 17 different tessellation factor values from 1 
 
 ## Analysis
 
-The chart show that FPS drops relatively linearly as tessellation factor increases, even though triangle count scales quadratically. This is likely because the tessellation triangles are only rendered up to a certain distance.
+The chart show that FPS drops relatively linearly as tessellation factor increases, even though triangle count scales quadratically. This is could be because the tessellation triangles are only rendered up to a certain distance or because of other rendering optimizations that Unity does.
 
 There are downward slopes up until tessellation factor 20 where the FPS starts to fall more gradually. Even at tessellation factor 64 the average FPS is above 60 and doesn't detract too much from the experience of the application. However my scenario doesn't fully represent a full video game but only an environment. I believe that tessellation factor 20 is optimal as the FPS is 90 and there is only 1 FPS difference between tessellation factor 12 and tessellation factor 20. 
 
